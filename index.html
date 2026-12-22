@@ -36,10 +36,12 @@
         EJS_core = "gba";
         EJS_gameName = "Pokemon FireRed";
         EJS_color = "#d32f2f";
-        EJS_startOnLoaded = false; // Shows a Play button to satisfy browser autoplay rules
-        EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
+        EJS_startOnLoaded = false;
+        
+        // Loads EmulatorJS from jsDelivr instead of emulatorjs.org
+        EJS_pathtodata = "https://jsdelivr.net";
         EJS_gameUrl = "firered.zip"; 
     </script>
-    <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
+    <script src="https://jsdelivr.net"></script>
 </body>
 </html>
