@@ -14,6 +14,13 @@
             overflow: hidden;
         }
         #game-container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #game {
             width: 100%;
             height: 100%;
         }
@@ -28,11 +35,9 @@
         EJS_player = "#game";
         EJS_core = "gba";
         EJS_gameName = "Pokemon FireRed";
-        EJS_color = "#d32f2f"; // FireRed theme color for UI controls
-        EJS_startOnLoaded = true;
+        EJS_color = "#d32f2f";
+        EJS_startOnLoaded = false; // Shows a Play button to satisfy browser autoplay rules
         EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
-        
-        // Make sure this matches the exact filename in your GitHub repo (case-sensitive!)
         EJS_gameUrl = "firered.zip"; 
     </script>
     <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
